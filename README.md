@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-27 by Bank of Albania — 20 rates. Updated 2026-11-27.</summary>
+<summary>Table as text: published 2026-11-27 by Bank of Albania (the API currently flags this table as stale) — 20 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
