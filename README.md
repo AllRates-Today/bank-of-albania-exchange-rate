@@ -32,30 +32,30 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by Bank of Albania — 20 rates. Updated 2026-12-24.</summary>
+<summary>Table as text: published 2026-12-28 by Bank of Albania — 20 rates. Updated 2026-12-28.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | ALL | reference | 54.58 |
-| CAD | ALL | reference | 58.36 |
-| CHF | ALL | reference | 96.84 |
-| CNH | ALL | reference | 12.54 |
-| CNY | ALL | reference | 12.55 |
+| AUD | ALL | reference | 54.28 |
+| CAD | ALL | reference | 58.23 |
+| CHF | ALL | reference | 96.74 |
+| CNH | ALL | reference | 12.51 |
+| CNY | ALL | reference | 12.51 |
 | CZK | ALL | reference | 3.65 |
-| DKK | ALL | reference | 11.98 |
-| EUR | ALL | reference | 89.52 |
-| GBP | ALL | reference | 106.97 |
+| DKK | ALL | reference | 11.96 |
+| EUR | ALL | reference | 89.37 |
+| GBP | ALL | reference | 106.8 |
 | HUF | ALL | reference | 0.2431 |
-| JPY | ALL | reference | 0.5173 |
+| JPY | ALL | reference | 0.5136 |
 | MKD | ALL | reference | 1.47 |
-| NOK | ALL | reference | 8.42 |
+| NOK | ALL | reference | 8.41 |
 | RUB | ALL | reference | 1.0063 |
-| SEK | ALL | reference | 7.98 |
+| SEK | ALL | reference | 7.95 |
 | TRY | ALL | reference | 1.62 |
-| USD | ALL | reference | 83.79 |
-| XAG | ALL | reference | 3560.78 |
-| XAU | ALL | reference | 305279.65 |
-| XDR | ALL | reference | 111.24 |
+| USD | ALL | reference | 83.63 |
+| XAG | ALL | reference | 3484.52 |
+| XAU | ALL | reference | 300861.8 |
+| XDR | ALL | reference | 111.12 |
 
 </details>
 
